@@ -3,7 +3,7 @@
 <p align="center">
   <strong>Modern Urban Living in Singapore</strong><br>
   Discover elegant architecture, smart design, and lifestyle comfort at 
-  <a href="https://pineryresidence.com.sg/" target="_blank" rel="noopener noreferrer">Pinery Residences Condo</a>.
+  <a href="https://pineryresidence.com.sg/" target="_blank" rel="noopener noreferrer">Pinery Residences</a>.
 </p>
 
 ---
